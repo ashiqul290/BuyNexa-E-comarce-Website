@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+body{
+    background-color: rgb(240, 240, 240);
+}
+.slick-next {
+    right: 0px;
+
+}
+.slick-prev:before, .slick-next:before {
+    font-size: 60px;
+}
+
+.star4{
+    color: gold;
+}
+.star5{
+    color: gold;
+}
+.slick-next {
+    right: 0px;
+}
